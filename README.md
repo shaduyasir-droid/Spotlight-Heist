@@ -8,9 +8,8 @@
 3. Ali Osama Ali   
 4. Omer Mohamed Hanafy   
 5. Shadu Yasser Mohamoud   
-### Work plan :
-### Roles & Responsibilities :
-### KPIs :
  **Instructor:** Youstina Hany 
-### Project files :
-
+### Project files:
+### Link:
+ **Facebook Link:** facebook.com/SpotlightHeist
+ **Instagram Link:**  https://www.instagram.com/spotlightheist/ 
