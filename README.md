@@ -11,5 +11,5 @@
  **Instructor:** Youstina Hany 
 ### Project files:
 ### Link:
- **Facebook Link:** facebook.com/SpotlightHeist
+ **Facebook Link:** https://www.facebook.com/SpotlightHeist/
  **Instagram Link:**  https://www.instagram.com/spotlightheist/ 
