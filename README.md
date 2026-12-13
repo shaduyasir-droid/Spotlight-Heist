@@ -19,4 +19,4 @@ https://app.notion.com/p/Project-DEPI-Round-5-Digital-Marketing-4fb9d9e331c982d8
  ### Instagram Spotlight Hesit Link:
  https://www.instagram.com/spotlightheist/ 
  ### Facebook Alma Link:
- https://www.facebook.com/profile.php?id=61597492769372
+facebook.com/almabeauty 
